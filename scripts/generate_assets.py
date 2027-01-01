@@ -16,7 +16,7 @@ from typing import Dict, List, Tuple
 
 USERNAME = "Keerthana205"
 ROOT = Path(__file__).resolve().parent.parent
-ASSETS = ROOT / "assets"
+ASSETS = ROOT / "assets" / "v2"
 
 FONT_SANS = (
     'ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", '
