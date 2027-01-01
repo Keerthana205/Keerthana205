@@ -495,7 +495,7 @@ def render_footer(t: Dict[str, str]) -> str:
         f'  <text x="26" y="45" font-family=\'{FONT_SANS}\' font-size="11.5" '
         f'fill="{t["text_muted"]}">Keerthana Devan  ·  B.Tech CSE  ·  College of Engineering Cherthala</text>\n'
         f'  <text x="{w - 26}" y="35" text-anchor="end" font-family=\'{FONT_MONO}\' '
-        f'font-size="12" font-weight="600" fill="{t["accent"]}">github.com/Keerthana205</text>\n'
+        f'font-size="12" font-weight="600" fill="{t["accent"]}">keerthana-devan.vercel.app ↗</text>\n'
     )
     return svg_wrap(w, h, body, "Footer — Keerthana Devan")
 
