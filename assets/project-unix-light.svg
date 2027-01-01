@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="126" viewBox="0 0 860 126" fill="none" role="img" aria-label="UniX — Student hub for tutoring, skill sharing, marketplace, and real-time communication.">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="96" viewBox="0 0 860 96" fill="none" role="img" aria-label="UniX — Student hub for tutoring, skill sharing, marketplace, and real-time communication.">
   <title>UniX — Student hub for tutoring, skill sharing, marketplace, and real-time communication.</title>
-  <rect x="0.5" y="0.5" width="859" height="125" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="26" y="28" width="48" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <g transform="translate(38, 40)" stroke="#8250df" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M 0,0 H 860 V 96 H 0 Z" fill="#edf3fc"/>
+  <path d="M 0.5,0 V 96 M 859.5,0 V 96" stroke="#96b4dc" stroke-width="1" fill="none"/>
+  <line x1="26" y1="95.5" x2="834" y2="95.5" stroke="#c2d4ec" stroke-width="1"/>
+  <rect x="24" y="25" width="44" height="44" rx="10" fill="rgba(9, 105, 218, 0.10)" stroke="rgba(9, 105, 218, 0.34)" stroke-width="1"/>
+  <g transform="translate(34, 35)" stroke="#0969da" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.5 7.2 6.5 15.8M13.5 7.2l4 8.6M7.5 18h9"/>
   </g>
-  <text x="96" y="42" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#1f2328">UniX</text>
-  <text x="155.6" y="41" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#818b98">·  E-Campus Platform · Team of 4</text>
-  <text x="96" y="67" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13.5" fill="#59636e">Student hub for tutoring, skill sharing, marketplace, and real-time communication.</text>
-  <rect x="96" y="82" width="89" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="140.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#59636e">HTML / CSS</text>
-  <rect x="193" y="82" width="89" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="237.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#59636e">JavaScript</text>
-  <rect x="290" y="82" width="75" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="327.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#59636e">Firebase</text>
-  <rect x="698" y="46" width="136" height="34" rx="9" fill="#ffffff" stroke="#afb8c1" stroke-width="1"/>
-  <text x="766.0" y="67" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#1f2328">View Repository ↗</text>
+  <text x="86" y="33" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" fill="#1b2430">UniX</text>
+  <text x="137.6" y="32" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#0969da">·  E-Campus Platform · Team of 4</text>
+  <text x="86" y="52" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#4a5d75">Student hub for tutoring, skill sharing, marketplace, and real-time communication.</text>
+  <rect x="86" y="62" width="83" height="20" rx="5" fill="#ffffff" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="127.5" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#4a5d75">HTML / CSS</text>
+  <rect x="176" y="62" width="83" height="20" rx="5" fill="#ffffff" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="217.5" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#4a5d75">JavaScript</text>
+  <rect x="266" y="62" width="70" height="20" rx="5" fill="#ffffff" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="301.0" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#4a5d75">Firebase</text>
+  <rect x="712" y="32" width="122" height="32" rx="8" fill="rgba(9, 105, 218, 0.10)" stroke="rgba(9, 105, 218, 0.34)" stroke-width="1"/>
+  <text x="773.0" y="52" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#0969da">View Repo ↗</text>
 </svg>

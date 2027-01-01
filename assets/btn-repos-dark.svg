@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="38" viewBox="0 0 140 38" fill="none" role="img" aria-label="Repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="34" viewBox="0 0 136 34" fill="none" role="img" aria-label="Repositories">
   <title>Repositories</title>
-  <rect x="0.5" y="0.5" width="139" height="37" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <g transform="translate(15, 11)" stroke="#e6edf3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <rect x="0.5" y="0.5" width="135" height="33" rx="9" fill="#1c2433" stroke="#33455e" stroke-width="1"/>
+  <g transform="translate(14, 9)" stroke="#58a6ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M3 2.5h10v11H3zM5.5 5.5h5M5.5 8h5M5.5 10.5h3"/>
   </g>
-  <text x="38" y="23.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="600" fill="#e6edf3">Repositories</text>
+  <text x="36" y="21.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="600" fill="#f0f6fc">Repositories</text>
 </svg>

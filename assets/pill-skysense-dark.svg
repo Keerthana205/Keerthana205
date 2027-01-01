@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="26" viewBox="0 0 128 26" fill="none" role="img" aria-label="SkySense Live">
+  <title>SkySense Live</title>
+  <rect x="0.5" y="0.5" width="127" height="25" rx="7" fill="rgba(88, 166, 255, 0.16)" stroke="rgba(88, 166, 255, 0.45)" stroke-width="1"/>
+  <text x="64.0" y="17" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.8" font-weight="500" fill="#58a6ff">SkySense Live ↗</text>
+</svg>

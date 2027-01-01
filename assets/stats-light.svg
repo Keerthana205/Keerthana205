@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="198" viewBox="0 0 860 198" fill="none" role="img" aria-label="GitHub Overview &amp; Language Breakdown">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="170" viewBox="0 0 860 170" fill="none" role="img" aria-label="GitHub Overview &amp; Language Breakdown">
   <title>GitHub Overview &amp; Language Breakdown</title>
-  <rect x="0.5" y="0.5" width="859" height="197" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <line x1="382" y1="24" x2="382" y2="174" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="28" y="28" width="156" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="42" y="50" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#818b98">PUBLIC REPOS</text>
-  <text x="42" y="75" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#1f2328">5</text>
-  <rect x="198" y="28" width="156" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="212" y="50" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#818b98">ACTIVE SINCE</text>
-  <text x="212" y="75" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#1f2328">2024</text>
-  <rect x="28" y="108" width="156" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="42" y="130" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#818b98">CODEBASE SIZE</text>
-  <text x="42" y="155" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#1f2328">1.89 MB</text>
-  <rect x="198" y="108" width="156" height="62" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-  <text x="212" y="130" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#818b98">PRIMARY FOCUS</text>
-  <text x="212" y="155" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="18" font-weight="700" fill="#1f2328">Web &amp; Tools</text>
-  <text x="412" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#818b98">MOST USED LANGUAGES</text>
-  <clipPath id="barClip"><rect x="412" y="58" width="418" height="10" rx="5"/></clipPath>
-  <rect x="412" y="58" width="418" height="10" rx="5" fill="#eaeef2"/>
+  <rect x="0.5" y="0.5" width="859" height="169" rx="12" fill="#edf3fc" stroke="#96b4dc" stroke-width="1"/>
+  <line x1="376" y1="20" x2="376" y2="150" stroke="#c2d4ec" stroke-width="1"/>
+  <rect x="24" y="22" width="158" height="56" rx="9" fill="#f6f9fe" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="38" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#0969da">PUBLIC REPOS</text>
+  <text x="38" y="65" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#1b2430">5</text>
+  <rect x="194" y="22" width="158" height="56" rx="9" fill="#f6f9fe" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="208" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#0969da">ACTIVE SINCE</text>
+  <text x="208" y="65" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#1b2430">2024</text>
+  <rect x="24" y="92" width="158" height="56" rx="9" fill="#f6f9fe" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="38" y="112" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#0969da">CODEBASE SIZE</text>
+  <text x="38" y="135" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#1b2430">1.91 MB</text>
+  <rect x="194" y="92" width="158" height="56" rx="9" fill="#f6f9fe" stroke="#c2d4ec" stroke-width="1"/>
+  <text x="208" y="112" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="1" fill="#0969da">PRIMARY FOCUS</text>
+  <text x="208" y="135" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="17" font-weight="700" fill="#1b2430">Web &amp; Tools</text>
+  <text x="404" y="35" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0969da">MOST USED LANGUAGES</text>
+  <clipPath id="barClip"><rect x="404" y="50" width="428" height="10" rx="5"/></clipPath>
+  <rect x="404" y="50" width="428" height="10" rx="5" fill="#d8e5f6"/>
   <g clip-path="url(#barClip)">
-    <rect x="412.00" y="58" width="118.27" height="10" fill="#e34c26"/>
-    <rect x="530.27" y="58" width="115.72" height="10" fill="#f1e05a"/>
-    <rect x="645.98" y="58" width="65.79" height="10" fill="#663399"/>
-    <rect x="711.77" y="58" width="61.23" height="10" fill="#3572A5"/>
-    <rect x="773.00" y="58" width="55.24" height="10" fill="#3178c6"/>
-    <rect x="828.24" y="58" width="1.76" height="10" fill="#336790"/>
+    <rect x="404.00" y="50" width="119.57" height="10" fill="#e34c26"/>
+    <rect x="523.57" y="50" width="116.99" height="10" fill="#f1e05a"/>
+    <rect x="640.56" y="50" width="67.30" height="10" fill="#3572A5"/>
+    <rect x="707.86" y="50" width="66.51" height="10" fill="#663399"/>
+    <rect x="774.37" y="50" width="55.85" height="10" fill="#3178c6"/>
+    <rect x="830.22" y="50" width="1.78" height="10" fill="#336790"/>
   </g>
-  <circle cx="417" cy="94" r="4.5" fill="#e34c26"/>
-  <text x="430" y="98" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">HTML</text>
-  <text x="600" y="98" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">28.3%</text>
-  <circle cx="631" cy="94" r="4.5" fill="#f1e05a"/>
-  <text x="644" y="98" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">JavaScript</text>
-  <text x="814" y="98" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">27.7%</text>
-  <circle cx="417" cy="124" r="4.5" fill="#663399"/>
-  <text x="430" y="128" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">CSS</text>
-  <text x="600" y="128" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">15.7%</text>
-  <circle cx="631" cy="124" r="4.5" fill="#3572A5"/>
-  <text x="644" y="128" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">Python</text>
-  <text x="814" y="128" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">14.6%</text>
-  <circle cx="417" cy="154" r="4.5" fill="#3178c6"/>
-  <text x="430" y="158" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">TypeScript</text>
-  <text x="600" y="158" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">13.2%</text>
-  <circle cx="631" cy="154" r="4.5" fill="#336790"/>
-  <text x="644" y="158" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">PLpgSQL</text>
-  <text x="814" y="158" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#59636e">0.4%</text>
+  <circle cx="409" cy="82" r="4.2" fill="#e34c26"/>
+  <text x="420" y="86" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">HTML</text>
+  <text x="594" y="86" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">27.9%</text>
+  <circle cx="627" cy="82" r="4.2" fill="#f1e05a"/>
+  <text x="638" y="86" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">JavaScript</text>
+  <text x="812" y="86" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">27.3%</text>
+  <circle cx="409" cy="110" r="4.2" fill="#3572A5"/>
+  <text x="420" y="114" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">Python</text>
+  <text x="594" y="114" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">15.7%</text>
+  <circle cx="627" cy="110" r="4.2" fill="#663399"/>
+  <text x="638" y="114" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">CSS</text>
+  <text x="812" y="114" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">15.5%</text>
+  <circle cx="409" cy="138" r="4.2" fill="#3178c6"/>
+  <text x="420" y="142" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">TypeScript</text>
+  <text x="594" y="142" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">13.0%</text>
+  <circle cx="627" cy="138" r="4.2" fill="#336790"/>
+  <text x="638" y="142" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1b2430">PLpgSQL</text>
+  <text x="812" y="142" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" fill="#4a5d75">0.4%</text>
 </svg>
