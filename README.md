@@ -98,10 +98,10 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/keerthana-devan-ba523a293">
+<a href="https://keerthana-devan.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img alt="Footer — Keerthana Devan" src="./assets/footer-dark.svg" width="100%">
+    <img alt="Footer — Keerthana Devan Portfolio" src="./assets/footer-dark.svg" width="100%">
   </picture>
 </a>
