@@ -507,6 +507,57 @@ def render_stats(t: Dict[str, str], stats: Dict) -> str:
     return svg_wrap(w, h, "".join(parts), "03 / GitHub Overview & Language Breakdown")
 
 
+def render_highlights(t: Dict[str, str]) -> str:
+    w, h = 860, 152
+    oy = 36
+    items = [
+        (
+            "EDUCATION",
+            "B.Tech CSE · Final Year",
+            "College of Engineering Cherthala",
+            "Kerala, India",
+            24,
+        ),
+        (
+            "WHAT I BUILD",
+            "Web Apps & DevTools",
+            "Shipped Exply (VS Code ext.) &",
+            "UniX (team of 4 campus hub)",
+            306,
+        ),
+        (
+            "AVAILABILITY",
+            "Open to Opportunities",
+            "SWE Internship or Entry-Level",
+            "Software Developer roles",
+            588,
+        ),
+    ]
+
+    parts = [
+        f'  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" '
+        f'fill="{t["surface"]}" stroke="{t["border"]}" stroke-width="1"/>\n',
+        inline_section_strip(t, "04", "EDUCATION & HIGHLIGHTS", w),
+    ]
+
+    for label, heading, line1, line2, ix in items:
+        parts.append(
+            f'  <rect x="{ix}" y="{oy + 12}" width="248" height="86" rx="9" '
+            f'fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1"/>\n'
+            f'  <rect x="{ix}" y="{oy + 24}" width="2.5" height="62" rx="1.2" fill="{t["accent"]}" opacity="0.85"/>\n'
+            f'  <text x="{ix + 14}" y="{oy + 31}" font-family=\'{FONT_MONO}\' font-size="9.5" '
+            f'font-weight="600" letter-spacing="1.1" fill="{t["accent"]}">{esc(label)}</text>\n'
+            f'  <text x="{ix + 14}" y="{oy + 51}" font-family=\'{FONT_SANS}\' font-size="13.5" '
+            f'font-weight="700" fill="{t["text"]}">{esc(heading)}</text>\n'
+            f'  <text x="{ix + 14}" y="{oy + 70}" font-family=\'{FONT_SANS}\' font-size="11.5" '
+            f'fill="{t["text_sec"]}">{esc(line1)}</text>\n'
+            f'  <text x="{ix + 14}" y="{oy + 85}" font-family=\'{FONT_SANS}\' font-size="11.5" '
+            f'fill="{t["text_sec"]}">{esc(line2)}</text>\n'
+        )
+
+    return svg_wrap(w, h, "".join(parts), "04 / Education & Highlights")
+
+
 def render_footer(t: Dict[str, str]) -> str:
     w, h = 860, 58
     body = (
@@ -563,11 +614,6 @@ def main() -> None:
             render_mini_pill(t, "SkySense Live", 130), encoding="utf-8"
         )
 
-        # Standalone header for the GitHub Actions snake SVG
-        (ASSETS / f"h-activity-{mode}.svg").write_text(
-            render_section_header(t, "04", "CONTRIBUTION ACTIVITY"), encoding="utf-8"
-        )
-
         # Unified Projects card (integrated header + 3 flush rows)
         (ASSETS / f"project-exply-{mode}.svg").write_text(
             render_project_row(
@@ -608,6 +654,7 @@ def main() -> None:
 
         (ASSETS / f"stack-{mode}.svg").write_text(render_stack(t), encoding="utf-8")
         (ASSETS / f"stats-{mode}.svg").write_text(render_stats(t, stats), encoding="utf-8")
+        (ASSETS / f"highlights-{mode}.svg").write_text(render_highlights(t), encoding="utf-8")
         (ASSETS / f"footer-{mode}.svg").write_text(render_footer(t), encoding="utf-8")
 
     print(f"Generated {len(list(ASSETS.glob('*.svg')))} SVG assets in {ASSETS}")
