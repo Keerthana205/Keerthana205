@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="172" height="126" viewBox="0 0 172 126" fill="none" role="img" aria-label="SkySense — Live Preview">
-  <title>SkySense — Live Preview</title>
-  <path d="M 0,0 H 160 Q 172,0 172,12 V 114 Q 172,126 160,126 H 0 Z" fill="#f6f8fa"/>
-  <path d="M 0,0.5 H 160 Q 171.5,0.5 171.5,12 V 114 Q 171.5,125.5 160,125.5 H 0" stroke="#d0d7de" stroke-width="1" fill="none"/>
-  <rect x="18.0" y="46" width="136" height="34" rx="9" fill="#ffffff" stroke="#afb8c1" stroke-width="1"/>
-  <text x="86.0" y="67" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#1f2328">Live Preview ↗</text>
-</svg>
