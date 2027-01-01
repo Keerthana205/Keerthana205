@@ -1,21 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="96" viewBox="0 0 860 96" fill="none" role="img" aria-label="Exply — Helps Python beginners understand code, debug with progressive hints &amp; practise.">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="130" viewBox="0 0 860 130" fill="none" role="img" aria-label="Exply — Helps Python beginners understand code, debug with progressive hints &amp; practise.">
   <title>Exply — Helps Python beginners understand code, debug with progressive hints &amp; practise.</title>
-  <path d="M 12,0 H 848 Q 860,0 860,12 V 96 H 0 V 12 Q 0,0 12,0 Z" fill="#1c2433"/>
-  <path d="M 0.5,96 V 12 Q 0.5,0.5 12,0.5 H 848 Q 859.5,0.5 859.5,12 V 96" stroke="#446084" stroke-width="1" fill="none"/>
-  <line x1="26" y1="95.5" x2="834" y2="95.5" stroke="#33455e" stroke-width="1"/>
-  <rect x="24" y="25" width="44" height="44" rx="10" fill="rgba(88, 166, 255, 0.16)" stroke="rgba(88, 166, 255, 0.45)" stroke-width="1"/>
-  <g transform="translate(34, 35)" stroke="#58a6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M 12,0 H 848 Q 860,0 860,12 V 130 H 0 V 12 Q 0,0 12,0 Z" fill="#161b22"/>
+  <path d="M 0.5,130 V 12 Q 0.5,0.5 12,0.5 H 848 Q 859.5,0.5 859.5,12 V 130" stroke="#30363d" stroke-width="1" fill="none"/>
+  <rect x="0.5" y="60" width="3" height="46" rx="1.5" fill="#58a6ff" opacity="0.8"/>
+  <rect x="24" y="16" width="3" height="14" rx="1.5" fill="#58a6ff"/>
+  <text x="35" y="27" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#58a6ff">01</text>
+  <text x="58" y="27" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#8b949e">/  SELECTED PROJECTS</text>
+  <line x1="222" y1="23" x2="836" y2="23" stroke="#30363d" stroke-width="1"/>
+  <circle cx="836" cy="23" r="2.2" fill="#58a6ff"/>
+  <line x1="24" y1="129.5" x2="836" y2="129.5" stroke="#30363d" stroke-width="1"/>
+  <rect x="24" y="60" width="44" height="44" rx="10" fill="#0d1117" stroke="rgba(88, 166, 255, 0.42)" stroke-width="1"/>
+  <g transform="translate(34, 70)" stroke="#58a6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M7 6 2 12l5 6M17 6l5 6-5 6M14 4l-4 16"/>
   </g>
-  <text x="86" y="33" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" fill="#f0f6fc">Exply</text>
-  <text x="148.0" y="32" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#58a6ff">·  VS Code Extension</text>
-  <text x="86" y="52" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#a3b5cc">Helps Python beginners understand code, debug with progressive hints &amp; practise.</text>
-  <rect x="86" y="62" width="57" height="20" rx="5" fill="#243044" stroke="#394e6b" stroke-width="1"/>
-  <text x="114.5" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#a3b5cc">Python</text>
-  <rect x="150" y="62" width="83" height="20" rx="5" fill="#243044" stroke="#394e6b" stroke-width="1"/>
-  <text x="191.5" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#a3b5cc">TypeScript</text>
-  <rect x="240" y="62" width="89" height="20" rx="5" fill="#243044" stroke="#394e6b" stroke-width="1"/>
-  <text x="284.5" y="75.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#a3b5cc">VS Code API</text>
-  <rect x="712" y="32" width="122" height="32" rx="8" fill="rgba(88, 166, 255, 0.16)" stroke="rgba(88, 166, 255, 0.45)" stroke-width="1"/>
-  <text x="773.0" y="52" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#58a6ff">View Repo ↗</text>
+  <text x="84" y="68" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" fill="#e6edf3">Exply</text>
+  <text x="146.0" y="67" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#58a6ff">·  VS Code Extension</text>
+  <text x="84" y="87" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" fill="#8b949e">Helps Python beginners understand code, debug with progressive hints &amp; practise.</text>
+  <rect x="84" y="97" width="57" height="20" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="112.5" y="110.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#8b949e">Python</text>
+  <rect x="148" y="97" width="83" height="20" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="189.5" y="110.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#8b949e">TypeScript</text>
+  <rect x="238" y="97" width="89" height="20" rx="5" fill="#21262d" stroke="#30363d" stroke-width="1"/>
+  <text x="282.5" y="110.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" fill="#8b949e">VS Code API</text>
+  <rect x="718" y="67" width="118" height="32" rx="8" fill="rgba(88, 166, 255, 0.13)" stroke="rgba(88, 166, 255, 0.42)" stroke-width="1"/>
+  <text x="777.0" y="87" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5" font-weight="600" fill="#58a6ff">View Repo ↗</text>
 </svg>

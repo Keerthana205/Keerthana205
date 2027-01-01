@@ -1,73 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="204" viewBox="0 0 860 204" fill="none" role="img" aria-label="Keerthana Devan — Final-year B.Tech CSE student">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" fill="none" role="img" aria-label="Keerthana Devan — Final-year B.Tech CSE student">
   <title>Keerthana Devan — Final-year B.Tech CSE student</title>
   <defs>
-    <radialGradient id="glowA" cx="85%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#388bfd" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#388bfd" stop-opacity="0"/>
+    <radialGradient id="blueGlow" cx="84%" cy="22%" r="46%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1f6feb" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowB" cx="15%" cy="95%" r="42%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#446084" opacity="0.55"/>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" opacity="0.55"/>
     </pattern>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#58a6ff"/>
-      <stop offset="55%" stop-color="#6cb6ff"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.1"/>
+      <stop offset="45%" stop-color="#79c0ff"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.15"/>
     </linearGradient>
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="859" height="203" rx="12"/>
+      <rect x="0.5" y="0.5" width="859" height="199" rx="12"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="860" height="204" fill="#1c2433"/>
-    <rect x="460" y="0" width="400" height="204" fill="url(#dotGrid)" opacity="0.7"/>
-    <rect width="860" height="204" fill="url(#glowA)"/>
-    <rect width="860" height="204" fill="url(#glowB)"/>
-    <rect x="0" y="0" width="860" height="3" fill="url(#accentLine)"/>
+    <rect width="860" height="200" fill="#161b22"/>
+    <rect x="460" y="0" width="400" height="200" fill="url(#dotGrid)" opacity="0.65"/>
+    <rect width="860" height="200" fill="url(#blueGlow)"/>
+    <rect x="0" y="0" width="860" height="3" fill="url(#topAccent)"/>
+
+    <!-- Subtle Blue Geometric Corner Decor -->
+    <path d="M 812 18 H 842 V 48" stroke="#58a6ff" stroke-width="1.5" opacity="0.45" fill="none"/>
+    <path d="M 18 182 H 48" stroke="#58a6ff" stroke-width="1.5" opacity="0.35" fill="none"/>
+    <circle cx="520" cy="40" r="2.2" fill="#58a6ff" opacity="0.6"/>
+    <circle cx="534" cy="40" r="2.2" fill="#58a6ff" opacity="0.28"/>
+    <circle cx="520" cy="160" r="3" stroke="#58a6ff" stroke-width="1.2" opacity="0.45" fill="none"/>
 
     <!-- Left Content -->
-    <text x="36" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#58a6ff">KEERTHANA205  ·  KERALA, INDIA</text>
+    <rect x="36" y="31" width="3" height="12" rx="1.5" fill="#58a6ff"/>
+    <text x="46" y="41" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#58a6ff">KEERTHANA205  ·  KERALA, INDIA</text>
 
-    <text x="36" y="84" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="36" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Keerthana Devan</text>
+    <text x="36" y="83" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="36" font-weight="700" letter-spacing="-0.8" fill="#e6edf3">Keerthana Devan</text>
 
-    <text x="36" y="114" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" fill="#a3b5cc">Final-year B.Tech CSE student at College of Engineering Cherthala.</text>
-    <text x="36" y="135" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" fill="#a3b5cc">I build practical developer tools and thoughtful web applications.</text>
+    <text x="36" y="113" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" fill="#8b949e">Final-year B.Tech CSE student at College of Engineering Cherthala.</text>
+    <text x="36" y="134" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" fill="#8b949e">I build practical developer tools and thoughtful web applications.</text>
 
     <!-- Status Pill -->
-    <rect x="36" y="154" width="346" height="28" rx="14" fill="rgba(86, 211, 100, 0.14)" stroke="rgba(86, 211, 100, 0.36)" stroke-width="1"/>
-    <circle cx="52" cy="168" r="3.8" fill="#56d364"/>
-    <circle cx="52" cy="168" r="6.8" fill="#56d364" opacity="0.22"/>
-    <text x="65" y="172" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="600" fill="#56d364">Open to SWE internships &amp; entry-level roles</text>
+    <rect x="36" y="152" width="346" height="28" rx="14" fill="rgba(63, 185, 80, 0.12)" stroke="rgba(63, 185, 80, 0.34)" stroke-width="1"/>
+    <circle cx="52" cy="166" r="3.8" fill="#3fb950"/>
+    <circle cx="52" cy="166" r="6.8" fill="#3fb950" opacity="0.22"/>
+    <text x="65" y="170" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.8" font-weight="600" fill="#3fb950">Open to SWE internships &amp; entry-level roles</text>
 
     <!-- Right Editorial Mini Code Card -->
-    <g transform="translate(556, 30)">
-      <rect width="270" height="142" rx="10" fill="#151c28" stroke="rgba(88, 166, 255, 0.45)" stroke-width="1"/>
-      <line x1="0" y1="28" x2="270" y2="28" stroke="#33455e" stroke-width="1"/>
-      <circle cx="15" cy="14" r="3.2" fill="#58a6ff" opacity="0.7"/>
-      <circle cx="27" cy="14" r="3.2" fill="#58a6ff" opacity="0.4"/>
-      <circle cx="39" cy="14" r="3.2" fill="#7a90ab" opacity="0.45"/>
-      <text x="55" y="18" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#7a90ab">profile.ts</text>
+    <g transform="translate(556, 29)">
+      <rect width="270" height="142" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <rect x="0" y="0" width="270" height="2.5" rx="1.2" fill="#58a6ff" opacity="0.85"/>
+      <line x1="0" y1="28" x2="270" y2="28" stroke="#30363d" stroke-width="1"/>
+      <circle cx="15" cy="14" r="3.2" fill="#58a6ff" opacity="0.85"/>
+      <circle cx="27" cy="14" r="3.2" fill="#58a6ff" opacity="0.45"/>
+      <circle cx="39" cy="14" r="3.2" fill="#6e7681" opacity="0.5"/>
+      <text x="55" y="18" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#6e7681">profile.ts</text>
 
       <text x="16" y="52" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#58a6ff">const</text>
-      <text x="56" y="52" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#f0f6fc">dev = {</text>
+      <text x="56" y="52" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#e6edf3">dev = {</text>
 
-      <text x="28" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#a3b5cc">focus:</text>
-      <text x="78" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#6cb6ff">"Web &amp; DevTools"</text>
-      <text x="191" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#7a90ab">,</text>
+      <text x="28" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#8b949e">focus:</text>
+      <text x="78" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#79c0ff">"Web &amp; DevTools"</text>
+      <text x="191" y="73" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#6e7681">,</text>
 
-      <text x="28" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#a3b5cc">stack:</text>
-      <text x="78" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#6cb6ff">"Python, JS, SQL"</text>
-      <text x="198" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#7a90ab">,</text>
+      <text x="28" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#8b949e">stack:</text>
+      <text x="78" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#79c0ff">"Python, JS, SQL"</text>
+      <text x="198" y="94" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#6e7681">,</text>
 
-      <text x="28" y="115" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#a3b5cc">shipped:</text>
-      <text x="92" y="115" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#56d364">["Exply", "UniX"]</text>
+      <text x="28" y="115" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#8b949e">shipped:</text>
+      <text x="92" y="115" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#3fb950">["Exply", "UniX"]</text>
 
-      <text x="16" y="133" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#f0f6fc">};</text>
+      <text x="16" y="133" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11.5" fill="#e6edf3">};</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="859" height="203" rx="12" stroke="#446084" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="199" rx="12" stroke="#30363d" stroke-width="1"/>
 </svg>

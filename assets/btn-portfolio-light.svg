@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="118" height="34" viewBox="0 0 118 34" fill="none" role="img" aria-label="Portfolio">
   <title>Portfolio</title>
-  <rect x="0.5" y="0.5" width="117" height="33" rx="9" fill="rgba(9, 105, 218, 0.10)" stroke="#0969da" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="117" height="33" rx="9" fill="rgba(9, 105, 218, 0.08)" stroke="rgba(9, 105, 218, 0.30)" stroke-width="1"/>
   <g transform="translate(14, 9)" stroke="#0969da" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13"/>
   </g>
