@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="206" viewBox="0 0 860 206" fill="none" role="img" aria-label="Tech Stack: Python, Java, C, JavaScript, SQL, HTML5, CSS3, TypeScript, Firebase, MySQL, Git">
+  <title>Tech Stack: Python, Java, C, JavaScript, SQL, HTML5, CSS3, TypeScript, Firebase, MySQL, Git</title>
+  <rect x="0.5" y="0.5" width="859" height="205" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="286.7" y1="22" x2="286.7" y2="184" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="573.3" y1="22" x2="573.3" y2="184" stroke="#d0d7de" stroke-width="1"/>
+  <text x="26.0" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#818b98">LANGUAGES</text>
+  <rect x="26.0" y="62" width="75" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="39.0" cy="77" r="3.8" fill="#3572A5"/>
+  <text x="50.0" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">Python</text>
+  <rect x="109.0" y="62" width="61" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="122.0" cy="77" r="3.8" fill="#b07219"/>
+  <text x="133.0" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">Java</text>
+  <rect x="178.0" y="62" width="40" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="191.0" cy="77" r="3.8" fill="#6e7681"/>
+  <text x="202.0" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">C</text>
+  <rect x="26.0" y="100" width="103" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="39.0" cy="115" r="3.8" fill="#f1e05a"/>
+  <text x="50.0" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">JavaScript</text>
+  <rect x="137.0" y="100" width="54" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="150.0" cy="115" r="3.8" fill="#e38c00"/>
+  <text x="161.0" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">SQL</text>
+  <text x="312.7" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#818b98">WEB &amp; FRONTEND</text>
+  <rect x="312.7" y="62" width="68" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="325.7" cy="77" r="3.8" fill="#e34c26"/>
+  <text x="336.7" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">HTML5</text>
+  <rect x="388.7" y="62" width="61" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="401.7" cy="77" r="3.8" fill="#663399"/>
+  <text x="412.7" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">CSS3</text>
+  <rect x="312.7" y="100" width="103" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="325.7" cy="115" r="3.8" fill="#3178c6"/>
+  <text x="336.7" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">TypeScript</text>
+  <rect x="423.7" y="100" width="123" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="436.7" cy="115" r="3.8" fill="#0969da"/>
+  <text x="447.7" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">Responsive UI</text>
+  <text x="599.3" y="42" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.4" fill="#818b98">DATA &amp; WORKFLOW</text>
+  <rect x="599.3" y="62" width="89" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="612.3" cy="77" r="3.8" fill="#ffca28"/>
+  <text x="623.3" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">Firebase</text>
+  <rect x="696.3" y="62" width="68" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="709.3" cy="77" r="3.8" fill="#00758f"/>
+  <text x="720.3" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">MySQL</text>
+  <rect x="772.3" y="62" width="54" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="785.3" cy="77" r="3.8" fill="#f05032"/>
+  <text x="796.3" y="81.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">Git</text>
+  <rect x="599.3" y="100" width="75" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="612.3" cy="115" r="3.8" fill="#59636e"/>
+  <text x="623.3" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">GitHub</text>
+  <rect x="682.3" y="100" width="82" height="30" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="695.3" cy="115" r="3.8" fill="#007acc"/>
+  <text x="706.3" y="119.5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="500" fill="#1f2328">VS Code</text>
+</svg>
