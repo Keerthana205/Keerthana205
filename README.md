@@ -57,20 +57,6 @@
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-highlights-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/h-highlights-light.svg">
-  <img alt="04 / Education and Highlights" src="./assets/h-highlights-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/highlights-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/highlights-light.svg">
-  <img alt="Education and Highlights" src="./assets/highlights-dark.svg" width="100%">
-</picture>
-
-<br>
-
 <a href="https://keerthana-devan.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
