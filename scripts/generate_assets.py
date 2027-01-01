@@ -620,7 +620,7 @@ def main() -> None:
         # Stack, Stats, Footer
         (ASSETS / f"stack-{mode}.svg").write_text(render_stack(t), encoding="utf-8")
         (ASSETS / f"stats-{mode}.svg").write_text(render_stats(t, stats), encoding="utf-8")
-        (ASSETS / f"footer-{mode}.svg").write_text(render_footer(t), encoding="utf-8")
+        (ASSETS / f"footer-v2-{mode}.svg").write_text(render_footer(t), encoding="utf-8")
 
     print(f"Generated {len(list(ASSETS.glob('*.svg')))} SVG assets in {ASSETS}")
 

@@ -59,8 +59,8 @@
 
 <a href="https://keerthana-devan.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-    <img alt="Footer — Keerthana Devan Portfolio" src="./assets/footer-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-v2-light.svg">
+    <img alt="Footer — Keerthana Devan Portfolio" src="./assets/footer-v2-dark.svg" width="100%">
   </picture>
 </a>
