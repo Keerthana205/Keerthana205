@@ -85,15 +85,15 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/h-activity-light.svg">
-  <img alt="04 / Contribution Activity" src="./assets/h-activity-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/h-highlights-light.svg">
+  <img alt="04 / Education and Highlights" src="./assets/h-highlights-dark.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Keerthana205/Keerthana205/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Keerthana205/Keerthana205/output/github-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Keerthana205/Keerthana205/output/github-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/highlights-light.svg">
+  <img alt="Education and Highlights" src="./assets/highlights-dark.svg" width="100%">
 </picture>
 
 <br>
