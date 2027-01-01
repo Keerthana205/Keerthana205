@@ -306,8 +306,8 @@ def render_project_card_left(
     icon_color: str,
     icon_svg: str,
 ) -> str:
-    """Left 78% of the project card (links to GitHub repository)."""
-    w, h = 670, 126
+    """Left 80% (688px) of the project card (links to GitHub repository)."""
+    w, h = 688, 126
     r = 12
     tag_x = 96
     tag_elements = []
@@ -321,7 +321,7 @@ def render_project_card_left(
         )
         tag_x += tw + 8
 
-    # Rounded left corners, flush square right edge
+    # Rounded left corners, flush square right edge (extends to w for zero gap)
     fill_path = f"M {r},0 H {w} V {h} H {r} Q 0,{h} 0,{h - r} V {r} Q 0,0 {r},0 Z"
     border_path = f"M {w},0.5 H {r} Q 0.5,0.5 0.5,{r} V {h - r} Q 0.5,{h - 0.5} {r},{h - 0.5} H {w}"
 
@@ -357,25 +357,23 @@ def render_project_card_right(
     name: str,
     action_label: str,
 ) -> str:
-    """Right 22% of the project card (links directly to Live Preview or Download)."""
-    w, h = 190, 126
+    """Right 20% (172px) of the project card (links directly to Live Preview or Download)."""
+    w, h = 172, 126
     r = 12
-    # Flush square left edge, rounded right corners
+    # Flush square left edge, rounded right corners (no left stroke for seamless join)
     fill_path = f"M 0,0 H {w - r} Q {w},0 {w},{r} V {h - r} Q {w},{h} {w - r},{h} H 0 Z"
     border_path = f"M 0,0.5 H {w - r} Q {w - 0.5},0.5 {w - 0.5},{r} V {h - r} Q {w - 0.5},{h - 0.5} {w - r},{h - 0.5} H 0"
 
-    btn_w = 144
+    btn_w = 136
     btn_x = (w - btn_w) / 2
     body = (
         f'  <path d="{fill_path}" fill="{t["surface"]}"/>\n'
         f'  <path d="{border_path}" stroke="{t["border"]}" stroke-width="1" fill="none"/>\n'
-        # Subtle internal divider inside the card
-        f'  <line x1="0.5" y1="22" x2="0.5" y2="{h - 22}" stroke="{t["border"]}" stroke-width="1"/>\n'
         # Crisp clickable button INSIDE the card
         f'  <rect x="{btn_x:.1f}" y="46" width="{btn_w}" height="34" rx="9" '
         f'fill="{t["bg"]}" stroke="{t["border_strong"]}" stroke-width="1"/>\n'
         f'  <text x="{w / 2:.1f}" y="67" text-anchor="middle" '
-        f'font-family=\'{FONT_SANS}\' font-size="12" font-weight="600" '
+        f'font-family=\'{FONT_SANS}\' font-size="11.5" font-weight="600" '
         f'fill="{t["text"]}">{esc(action_label)} ↗</text>\n'
     )
     return svg_wrap(w, h, body, f"{name} — {action_label}")

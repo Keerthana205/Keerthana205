@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="670" height="126" viewBox="0 0 670 126" fill="none" role="img" aria-label="Exply — Helps Python beginners understand code, debug &amp; practise. (View Repository)">
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="126" viewBox="0 0 688 126" fill="none" role="img" aria-label="Exply — Helps Python beginners understand code, debug &amp; practise. (View Repository)">
   <title>Exply — Helps Python beginners understand code, debug &amp; practise. (View Repository)</title>
-  <path d="M 12,0 H 670 V 126 H 12 Q 0,126 0,114 V 12 Q 0,0 12,0 Z" fill="#161b22"/>
-  <path d="M 670,0.5 H 12 Q 0.5,0.5 0.5,12 V 114 Q 0.5,125.5 12,125.5 H 670" stroke="#30363d" stroke-width="1" fill="none"/>
+  <path d="M 12,0 H 688 V 126 H 12 Q 0,126 0,114 V 12 Q 0,0 12,0 Z" fill="#161b22"/>
+  <path d="M 688,0.5 H 12 Q 0.5,0.5 0.5,12 V 114 Q 0.5,125.5 12,125.5 H 688" stroke="#30363d" stroke-width="1" fill="none"/>
   <rect x="26" y="34" width="48" height="48" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <g transform="translate(38, 46)" stroke="#58a6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <path d="M7 6 2 12l5 6M17 6l5 6-5 6M14 4l-4 16"/>
@@ -15,5 +15,5 @@
   <text x="209.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#8b949e">TypeScript</text>
   <rect x="262" y="82" width="95" height="22" rx="6" fill="#21262d" stroke="#30363d" stroke-width="1"/>
   <text x="309.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#8b949e">VS Code API</text>
-  <text x="650" y="97" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#58a6ff">Source Code ↗</text>
+  <text x="668" y="97" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#58a6ff">Source Code ↗</text>
 </svg>

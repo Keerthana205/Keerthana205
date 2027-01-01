@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="670" height="126" viewBox="0 0 670 126" fill="none" role="img" aria-label="UniX — Student hub for tutoring, skill sharing &amp; marketplace. (View Repository)">
+<svg xmlns="http://www.w3.org/2000/svg" width="688" height="126" viewBox="0 0 688 126" fill="none" role="img" aria-label="UniX — Student hub for tutoring, skill sharing &amp; marketplace. (View Repository)">
   <title>UniX — Student hub for tutoring, skill sharing &amp; marketplace. (View Repository)</title>
-  <path d="M 12,0 H 670 V 126 H 12 Q 0,126 0,114 V 12 Q 0,0 12,0 Z" fill="#f6f8fa"/>
-  <path d="M 670,0.5 H 12 Q 0.5,0.5 0.5,12 V 114 Q 0.5,125.5 12,125.5 H 670" stroke="#d0d7de" stroke-width="1" fill="none"/>
+  <path d="M 12,0 H 688 V 126 H 12 Q 0,126 0,114 V 12 Q 0,0 12,0 Z" fill="#f6f8fa"/>
+  <path d="M 688,0.5 H 12 Q 0.5,0.5 0.5,12 V 114 Q 0.5,125.5 12,125.5 H 688" stroke="#d0d7de" stroke-width="1" fill="none"/>
   <rect x="26" y="34" width="48" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
   <g transform="translate(38, 46)" stroke="#8250df" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.5 7.2 6.5 15.8M13.5 7.2l4 8.6M7.5 18h9"/>
@@ -15,5 +15,5 @@
   <text x="237.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#59636e">JavaScript</text>
   <rect x="290" y="82" width="75" height="22" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
   <text x="327.5" y="97" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#59636e">Firebase</text>
-  <text x="650" y="97" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#0969da">Source Code ↗</text>
+  <text x="668" y="97" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" fill="#0969da">Source Code ↗</text>
 </svg>
