@@ -297,7 +297,7 @@ def render_section_header(t: Dict[str, str], index: str, title: str) -> str:
     return svg_wrap(w, h, body, f"{index} / {title}")
 
 
-def render_project_card(
+def render_project_card_left(
     t: Dict[str, str],
     name: str,
     category: str,
@@ -305,9 +305,10 @@ def render_project_card(
     tags: List[str],
     icon_color: str,
     icon_svg: str,
-    cta_label: str = "View Repository",
 ) -> str:
-    w, h = 860, 126
+    """Left 78% of the project card (links to GitHub repository)."""
+    w, h = 670, 126
+    r = 12
     tag_x = 96
     tag_elements = []
     for tag in tags:
@@ -320,16 +321,17 @@ def render_project_card(
         )
         tag_x += tw + 8
 
-    cta_w = 136
-    cta_x = w - cta_w - 26
+    # Rounded left corners, flush square right edge
+    fill_path = f"M {r},0 H {w} V {h} H {r} Q 0,{h} 0,{h - r} V {r} Q 0,0 {r},0 Z"
+    border_path = f"M {w},0.5 H {r} Q 0.5,0.5 0.5,{r} V {h - r} Q 0.5,{h - 0.5} {r},{h - 0.5} H {w}"
 
     body = (
-        f'  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" '
-        f'fill="{t["surface"]}" stroke="{t["border"]}" stroke-width="1"/>\n'
+        f'  <path d="{fill_path}" fill="{t["surface"]}"/>\n'
+        f'  <path d="{border_path}" stroke="{t["border"]}" stroke-width="1" fill="none"/>\n'
         # Left Icon Tile
-        f'  <rect x="26" y="28" width="48" height="48" rx="12" '
+        f'  <rect x="26" y="34" width="48" height="48" rx="12" '
         f'fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1"/>\n'
-        f'  <g transform="translate(38, 40)" stroke="{icon_color}" stroke-width="1.7" '
+        f'  <g transform="translate(38, 46)" stroke="{icon_color}" stroke-width="1.7" '
         f'stroke-linecap="round" stroke-linejoin="round" fill="none">\n'
         f"    {icon_svg}\n"
         f"  </g>\n"
@@ -343,14 +345,40 @@ def render_project_card(
         f'fill="{t["text_sec"]}">{esc(description)}</text>\n'
         # Tags
         + "".join(tag_elements)
-        # Right CTA Pill
-        + f'  <rect x="{cta_x}" y="46" width="{cta_w}" height="34" rx="9" '
-        f'fill="{t["bg"]}" stroke="{t["border_strong"]}" stroke-width="1"/>\n'
-        f'  <text x="{cta_x + cta_w / 2:.1f}" y="67" text-anchor="middle" '
-        f'font-family=\'{FONT_SANS}\' font-size="12" font-weight="600" '
-        f'fill="{t["text"]}">{esc(cta_label)} ↗</text>\n'
+        # Subtle Repo hint on right edge of left slice
+        + f'  <text x="{w - 20}" y="97" text-anchor="end" font-family=\'{FONT_MONO}\' '
+        f'font-size="10.5" fill="{t["accent"]}">Source Code ↗</text>\n'
     )
-    return svg_wrap(w, h, body, f"{name} — {description}")
+    return svg_wrap(w, h, body, f"{name} — {description} (View Repository)")
+
+
+def render_project_card_right(
+    t: Dict[str, str],
+    name: str,
+    action_label: str,
+) -> str:
+    """Right 22% of the project card (links directly to Live Preview or Download)."""
+    w, h = 190, 126
+    r = 12
+    # Flush square left edge, rounded right corners
+    fill_path = f"M 0,0 H {w - r} Q {w},0 {w},{r} V {h - r} Q {w},{h} {w - r},{h} H 0 Z"
+    border_path = f"M 0,0.5 H {w - r} Q {w - 0.5},0.5 {w - 0.5},{r} V {h - r} Q {w - 0.5},{h - 0.5} {w - r},{h - 0.5} H 0"
+
+    btn_w = 144
+    btn_x = (w - btn_w) / 2
+    body = (
+        f'  <path d="{fill_path}" fill="{t["surface"]}"/>\n'
+        f'  <path d="{border_path}" stroke="{t["border"]}" stroke-width="1" fill="none"/>\n'
+        # Subtle internal divider inside the card
+        f'  <line x1="0.5" y1="22" x2="0.5" y2="{h - 22}" stroke="{t["border"]}" stroke-width="1"/>\n'
+        # Crisp clickable button INSIDE the card
+        f'  <rect x="{btn_x:.1f}" y="46" width="{btn_w}" height="34" rx="9" '
+        f'fill="{t["bg"]}" stroke="{t["border_strong"]}" stroke-width="1"/>\n'
+        f'  <text x="{w / 2:.1f}" y="67" text-anchor="middle" '
+        f'font-family=\'{FONT_SANS}\' font-size="12" font-weight="600" '
+        f'fill="{t["text"]}">{esc(action_label)} ↗</text>\n'
+    )
+    return svg_wrap(w, h, body, f"{name} — {action_label}")
 
 
 def render_stack(t: Dict[str, str]) -> str:
@@ -571,41 +599,53 @@ def main() -> None:
             render_section_header(t, "04", "EDUCATION & HIGHLIGHTS"), encoding="utf-8"
         )
 
-        # Project cards
-        (ASSETS / f"project-exply-{mode}.svg").write_text(
-            render_project_card(
+        # Project cards (flush left repo slice + right live/download button slice)
+        (ASSETS / f"project-exply-main-{mode}.svg").write_text(
+            render_project_card_left(
                 t,
                 "Exply",
                 "VS Code Extension",
-                "Helps Python beginners understand code, debug with progressive hints & practise.",
+                "Helps Python beginners understand code, debug & practise.",
                 ["Python", "TypeScript", "VS Code API"],
                 t["accent"],
                 icons["exply"],
             ),
             encoding="utf-8",
         )
-        (ASSETS / f"project-unix-{mode}.svg").write_text(
-            render_project_card(
+        (ASSETS / f"project-exply-action-{mode}.svg").write_text(
+            render_project_card_right(t, "Exply", "Download Latest"),
+            encoding="utf-8",
+        )
+        (ASSETS / f"project-unix-main-{mode}.svg").write_text(
+            render_project_card_left(
                 t,
                 "UniX",
                 "E-Campus Platform · Team of 4",
-                "Student hub for tutoring, skill sharing, marketplace, and real-time communication.",
+                "Student hub for tutoring, skill sharing & marketplace.",
                 ["HTML / CSS", "JavaScript", "Firebase"],
                 t["accent2"],
                 icons["unix"],
             ),
             encoding="utf-8",
         )
-        (ASSETS / f"project-skysense-{mode}.svg").write_text(
-            render_project_card(
+        (ASSETS / f"project-unix-action-{mode}.svg").write_text(
+            render_project_card_right(t, "UniX", "Live Preview"),
+            encoding="utf-8",
+        )
+        (ASSETS / f"project-skysense-main-{mode}.svg").write_text(
+            render_project_card_left(
                 t,
                 "SkySense",
                 "Weather & AQI Dashboard",
-                "Responsive real-time weather, 5-day forecasts, activity scoring & dynamic themes.",
+                "Real-time weather, 5-day forecasts & dynamic themes.",
                 ["JavaScript", "REST API", "Responsive UI"],
                 t["green"],
                 icons["skysense"],
             ),
+            encoding="utf-8",
+        )
+        (ASSETS / f"project-skysense-action-{mode}.svg").write_text(
+            render_project_card_right(t, "SkySense", "Live Preview"),
             encoding="utf-8",
         )
 

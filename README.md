@@ -21,38 +21,11 @@
   <img alt="01 / Selected Projects" src="./assets/h-projects-dark.svg" width="100%">
 </picture>
 
-<a href="https://github.com/Keerthana205/Exply">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-exply-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-exply-light.svg">
-    <img alt="Exply — VS Code extension for Python beginners" src="./assets/project-exply-dark.svg" width="100%">
-  </picture>
-</a>
-<p align="right">
-  <a href="https://github.com/Keerthana205/Exply/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-download-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-download-light.svg"><img alt="Download Exply Latest Release" src="./assets/pill-download-dark.svg" height="26"></picture></a>
-</p>
+<p align="center"><a href="https://github.com/Keerthana205/Exply"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-exply-main-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-exply-main-light.svg"><img alt="Exply — VS Code extension for Python beginners" src="./assets/project-exply-main-dark.svg" width="77.9%"></picture></a><a href="https://github.com/Keerthana205/Exply/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-exply-action-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-exply-action-light.svg"><img alt="Download Exply Latest Release" src="./assets/project-exply-action-dark.svg" width="22.1%"></picture></a></p>
 
-<a href="https://github.com/Keerthana205/UniX">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-unix-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-unix-light.svg">
-    <img alt="UniX — E-campus platform built by a team of four" src="./assets/project-unix-dark.svg" width="100%">
-  </picture>
-</a>
-<p align="right">
-  <a href="https://keerthana205.github.io/UniX/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-live-light.svg"><img alt="UniX Live Preview" src="./assets/pill-live-dark.svg" height="26"></picture></a>
-</p>
+<p align="center"><a href="https://github.com/Keerthana205/UniX"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-unix-main-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-unix-main-light.svg"><img alt="UniX — E-campus platform built by a team of four" src="./assets/project-unix-main-dark.svg" width="77.9%"></picture></a><a href="https://keerthana205.github.io/UniX/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-unix-action-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-unix-action-light.svg"><img alt="UniX Live Preview" src="./assets/project-unix-action-dark.svg" width="22.1%"></picture></a></p>
 
-<a href="https://github.com/Keerthana205/SkySense">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-skysense-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-skysense-light.svg">
-    <img alt="SkySense — Weather and air quality dashboard" src="./assets/project-skysense-dark.svg" width="100%">
-  </picture>
-</a>
-<p align="right">
-  <a href="https://keerthana205.github.io/SkySense/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-live-light.svg"><img alt="SkySense Live Preview" src="./assets/pill-live-dark.svg" height="26"></picture></a>
-</p>
+<p align="center"><a href="https://github.com/Keerthana205/SkySense"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skysense-main-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-skysense-main-light.svg"><img alt="SkySense — Weather and air quality dashboard" src="./assets/project-skysense-main-dark.svg" width="77.9%"></picture></a><a href="https://keerthana205.github.io/SkySense/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-skysense-action-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/project-skysense-action-light.svg"><img alt="SkySense Live Preview" src="./assets/project-skysense-action-dark.svg" width="22.1%"></picture></a></p>
 
 <br>
 
