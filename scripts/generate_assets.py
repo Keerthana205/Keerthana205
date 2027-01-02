@@ -211,29 +211,45 @@ def render_project_row(t: Dict[str, str], name: str, desc: str, show_rule: bool)
 
 
 def render_project_inline_halves(
-    t: Dict[str, str], name: str, desc: str, secondary_label: str
+    t: Dict[str, str], name: str, desc: str | List[str], secondary_label: str
 ) -> tuple[str, str]:
-    """Single-row open-canvas project (NO box!): left slice has name+desc+Code ↗, right slice has Download/Live ↗."""
-    w, h = 860, 44
+    """Single-row (or clean 2-line) open-canvas project (NO box!): left slice has name+desc+Code ↗, right slice has Download/Live ↗."""
+    lines = [desc] if isinstance(desc, str) else desc
+    w = 860
+    h = 44 if len(lines) == 1 else 62
     split_x = 714  # left 83%, right 17%
     name_offsets = {"Exply": 68, "UniX": 58, "SkySense": 100}
     desc_x = 26 + name_offsets.get(name, int(len(name) * 12.2 + 18))
+    cy = 26.5 if len(lines) == 1 else 33.5
+    marker_y = 21 if len(lines) == 1 else 28
+
+    if len(lines) == 1:
+        desc_svg = (
+            f'  <text x="{desc_x}" y="26.5" font-family=\'{FONT_SANS}\' font-size="14.5" '
+            f'font-weight="400" fill="{t["text_sec"]}">—  {esc(lines[0])}</text>\n'
+        )
+    else:
+        desc_svg = (
+            f'  <text x="{desc_x}" y="24" font-family=\'{FONT_SANS}\' font-size="14.5" '
+            f'font-weight="400" fill="{t["text_sec"]}">—  {esc(lines[0])}</text>\n'
+            f'  <text x="{desc_x + 20}" y="44" font-family=\'{FONT_SANS}\' font-size="14.5" '
+            f'font-weight="400" fill="{t["text_sec"]}">{esc(lines[1])}</text>\n'
+        )
 
     marker = (
-        f'<path d="M 7,17 L 13,21 L 7,25" stroke="{t["accent"]}" stroke-width="1.6" '
+        f'<path d="M 7,{marker_y - 4} L 13,{marker_y} L 7,{marker_y + 4}" stroke="{t["accent"]}" stroke-width="1.6" '
         f'stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
     )
     body = (
         f'  {marker}\n'
-        f'  <text x="26" y="27" font-family=\'{FONT_SANS}\' font-size="20" font-weight="700" '
+        f'  <text x="26" y="{cy + 0.5}" font-family=\'{FONT_SANS}\' font-size="20" font-weight="700" '
         f'letter-spacing="-0.4" fill="{t["text"]}">{esc(name)}</text>\n'
-        f'  <text x="{desc_x}" y="26.5" font-family=\'{FONT_SANS}\' font-size="14.5" '
-        f'font-weight="400" fill="{t["text_sec"]}">—  {esc(desc)}</text>\n'
-        f'  <text x="{split_x - 14}" y="26.5" text-anchor="end" font-family=\'{FONT_SANS}\' '
+        f'{desc_svg}'
+        f'  <text x="{split_x - 14}" y="{cy}" text-anchor="end" font-family=\'{FONT_SANS}\' '
         f'font-size="13.5" font-weight="600" fill="{t["accent"]}">Code ↗</text>\n'
-        f'  <text x="{split_x + 4}" y="26.5" text-anchor="middle" font-family=\'{FONT_MONO}\' '
+        f'  <text x="{split_x + 4}" y="{cy}" text-anchor="middle" font-family=\'{FONT_MONO}\' '
         f'font-size="13" fill="{t["text_muted"]}">·</text>\n'
-        f'  <text x="{split_x + 18}" y="26.5" font-family=\'{FONT_SANS}\' '
+        f'  <text x="{split_x + 18}" y="{cy}" font-family=\'{FONT_SANS}\' '
         f'font-size="13.5" font-weight="600" fill="{t["text"]}">{esc(secondary_label)} ↗</text>\n'
         f'  <line x1="26" y1="{h - 1}" x2="{w - 6}" y2="{h - 1}" stroke="{t["rule"]}" stroke-width="1" opacity="0.65"/>\n'
     )
@@ -357,8 +373,8 @@ def main() -> None:
         write(f"h-skills-{mode}.svg", render_section_heading(t, "SKILLS"))
 
         for pname, pdesc, sec_lbl in [
-            ("exply", "VS Code extension for Python beginners to debug & practise.", "Download"),
-            ("unix", "Campus platform for tutoring, trading & skill sharing (team of 4).", "Live"),
+            ("exply", "VS Code extension to learn, debug & practise Python.", "Download"),
+            ("unix", "All-in-one campus platform for skill exchange, trading & lost & found.", "Live"),
             ("skysense", "Weather & air quality dashboard with 5-day forecasts.", "Live"),
         ]:
             display_name = {"exply": "Exply", "unix": "UniX", "skysense": "SkySense"}[pname]
